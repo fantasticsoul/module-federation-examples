@@ -1,0 +1,18 @@
+{
+  "name": "third-party-scripts",
+  "description": "This example demos a basic host-remote application with third-party remotes or vendor code.",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "start": "pnpm --filter third-party-scripts_* --parallel start",
+    "build": "pnpm --filter third-party-scripts_* --parallel build",
+    "serve": "pnpm --filter third-party-scripts_* --parallel serve",
+    "clean": "pnpm --filter third-party-scripts_* --parallel clean",
+    "test:e2e": "pnpm exec playwright test",
+    "e2e:ci": "pnpm exec playwright test --reporter=list"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.57.0",
+    "playwright": "1.57.0"
+  }
+}

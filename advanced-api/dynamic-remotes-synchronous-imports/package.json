@@ -1,0 +1,21 @@
+{
+  "name": "dynamic-remotes-synchronous-imports",
+  "workspaces": [
+    "./app1",
+    "./app2"
+  ],
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "start": "pnpm --filter dynamic-remotes-synchronous-imports_app* --parallel start",
+    "build": "pnpm --filter dynamic-remotes-synchronous-imports_app* --parallel build",
+    "serve": "pnpm --filter dynamic-remotes-synchronous-imports_app* --parallel serve",
+    "clean": "pnpm --filter dynamic-remotes-synchronous-imports_app* --parallel clean",
+    "e2e:ci": "pnpm exec playwright test",
+    "legacy:e2e:ci": "pnpm exec playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.57.0",
+    "wait-on": "7.2.0"
+  }
+}

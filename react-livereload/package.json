@@ -1,0 +1,20 @@
+{
+  "name": "react-hmr",
+  "private": true,
+  "version": "1.0.0",
+  "description": "LiveReload with a React app",
+  "main": "index.js",
+  "repository": "https://github.com/burhanuday/module-federation-with-react",
+  "author": "burhanuday",
+  "license": "MIT",
+  "scripts": {
+    "start": "pnpm --filter react-hmr* --parallel run start",
+    "e2e": "playwright test",
+    "e2e:ci": "playwright test --reporter=list"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.57.0",
+    "concurrently": "8.2.2",
+    "wait-on": "7.2.0"
+  }
+}

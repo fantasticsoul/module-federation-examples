@@ -1,0 +1,22 @@
+{
+  "name": "nextjs-ssr",
+  "description": "Server Side Rendering with Next.js",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "preinstall": "pnpm install --ignore-scripts",
+    "start": " pnpm --parallel --filter nextjs-ssr_* dev",
+    "build": "pnpm --parallel --filter nextjs-ssr_* build",
+    "serve": "pnpm --parallel --filter nextjs-ssr_* start",
+    "test:e2e": "npx playwright test",
+    "e2e:ci": "pnpm build && pnpm exec playwright test --reporter=list"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2",
+    "wait-on": "7.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.57.0",
+    "playwright": "1.57.0"
+  }
+}

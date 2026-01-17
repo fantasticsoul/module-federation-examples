@@ -1,0 +1,18 @@
+{
+  "name": "typescript-react-fallback",
+  "description": "This example demos a basic host/remote application with TypeScript using [Project References], to show how to render another remote as a fallback if a remote fails to render.",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "start": "pnpm run --filter typescript-react-fallback_app* --parallel start",
+    "build": "pnpm run --filter typescript-react-fallback_app* build",
+    "serve": "pnpm run --filter typescript-react-fallback_app* --parallel serve",
+    "clean": "pnpm run --filter typescript-react-fallback_app* --parallel clean",
+    "e2e": "pnpm exec playwright test",
+    "e2e:headed": "pnpm exec playwright test --headed",
+    "e2e:ci": "pnpm exec playwright test --reporter=list"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.57.0"
+  }
+}

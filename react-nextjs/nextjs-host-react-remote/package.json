@@ -1,0 +1,18 @@
+{
+  "name": "nextjs-host-react-remote",
+  "private": true,
+  "version": "0.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "pnpm --filter nextjs-host-react-remote_* --parallel run start",
+    "test:e2e": "playwright test"
+  },
+  "author": "Omher",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "8.2.2",
+    "wait-on": "7.2.0",
+    "@playwright/test": "1.57.0"
+  }
+}

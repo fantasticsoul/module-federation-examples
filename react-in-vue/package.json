@@ -1,0 +1,19 @@
+{
+  "name": "react-in-vue",
+  "description": "Demo of fetching a React component in a Vue app via Module Federation, showcasing two-way communication and lifecycle management.",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "start": "pnpm run --filter react-in-vue_* --parallel start",
+    "build": "pnpm run --filter react-in-vue_* build",
+    "serve": "pnpm run --filter react-in-vue_* --parallel serve",
+    "clean": "pnpm run --filter react-in-vue_* --parallel clean",
+    "e2e:ci": "playwright test --reporter=list",
+    "e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@babel/preset-react": "7.24.7",
+    "wait-on": "7.2.0",
+    "@playwright/test": "1.57.0"
+  }
+}

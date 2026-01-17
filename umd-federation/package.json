@@ -1,0 +1,22 @@
+{
+  "name": "umd-federation",
+  "private": true,
+  "version": "1.0.0",
+  "description": "UMD output target for Module Federation",
+  "main": "index.js",
+  "scripts": {
+    "preinstall": "pnpm install --ignore-scripts",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "pnpm --filter umd-federation_app* --parallel start",
+    "test:e2e": "pnpm exec playwright test",
+    "e2e:ci": "pnpm exec playwright test --reporter=list"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "1.57.0",
+    "playwright": "1.57.0",
+    "umfjs": "0.3.7"
+  }
+}
